@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream:   #F2EDE4;
+  --cream2:  #EAE4DA;
+  --ink:     #0D0D0D;
+  --red:     #D4291A;
+  --red-dim: rgba(212, 41, 26, 0.1);
+  --warm:    #3A3530;
+  --muted:   #8A8278;
+  --border:  rgba(13,13,13,0.1);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  cursor: none;
+}
+
+body { background: var(--cream); overflow-x: hidden; }
+#root { width: 100%; min-height: 100vh; }
+
+* { cursor: none !important; }
+a, button, [role="button"] { cursor: none !important; }
+
+::selection { background: var(--red); color: #fff; }
+::-webkit-scrollbar { width: 2px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--red); }
+
+.display { font-family: 'Playfair Display', Georgia, serif; }
+.label  { font-family: 'Josefin Sans', sans-serif; }
